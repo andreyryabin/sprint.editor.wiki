@@ -1,1 +1,61 @@
-# Welcome
+Установка модуля
+-------------------------
+Установите модуль "Редактор блоков (sprint.editor)" через маркетплейс
+
+В настройках свойств инфоблоков и hightload-блоков появится новый тип свойства - "Редактор блоков"
+
+Создайте свойство с этим типом и переходите к редактированию элементов 
+
+Подключение компонента в публичной части
+-------------------------
+Способ 1 - вы знаете что у заданного элемента есть поле с редактором блоков и отображаете его
+
+```
+<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
+    'IBLOCK_ID' => 29,
+    'ELEMENT_ID' => 2994,
+    'PROPERTY_CODE' => 'EDITOR',
+),false,array(
+    'HIDE_ICONS' => 'Y'
+))?>
+```
+
+Способ 2 - вы знаете что у заданного элемента есть поле с редактором блоков, а может даже несколько и отображаете их
+
+```
+<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
+    'IBLOCK_ID' => 29,
+    'ELEMENT_ID' => 2994,
+),false,array(
+    'HIDE_ICONS' => 'Y'
+))?>
+```
+
+
+Способ 3 - вы самостоятельно получили содержимое поля редактора блоков и отображаете его
+```
+<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
+    'JSON' => '[]',
+),false,array(
+    'HIDE_ICONS' => 'Y'
+))?>
+```
+
+
+Шаблоны для компонента
+-------------------------
+Вам конечно же не подойдут стандартные шаблоны блоков для отображения в публичке, 
+вот список путей в которых компонент будет искать ваши шаблоны блоков: 
+
+1. local|bitrix/templates/.default/components/sprint.editor/blocks/{template_name}/{block_name}.php
+2. local|bitrix/templates/.default/components/sprint.editor/blocks/.default/{block_name}.php
+3. local|bitrix/components/sprint.editor/blocks/templates/{template_name}/{block_name}.php
+4. local|bitrix/components/sprint.editor/blocks/templates/.default/{block_name}.php
+
+здесь {template_name} - это шаблон компонента, а {block_name} - название блока
+
+
+
+Создание новых блоков
+-------------------------
+Пусть это будет пока секретом
