@@ -69,6 +69,13 @@
 здесь {template_name} - это шаблон компонента, а {block_name} - название блока
 
 
+**Шаблоны блоков лучше скопировать**
+
+из bitrix/components/sprint.editor/blocks/templates/.default/
+в bitrix/templates/.default/components/sprint.editor/blocks/.default/
+
+чтоб не затерлись при обновлении и чтоб меньше приходилось их искать
+
 
 ## Создание новых блоков ##
 
