@@ -41,6 +41,20 @@
 ))?>
 ```
 
+Подключение в шаблоне компонента bitrix:news.detail
+-------------------------
+```
+<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
+    'IBLOCK_ID' => $arResult['IBLOCK_ID'],
+    'ELEMENT_ID' => $arResult['ID'],
+),false,array(
+    'HIDE_ICONS' => 'Y'
+))?>
+
+```
+
+
+
 
 Шаблоны для компонента
 -------------------------
