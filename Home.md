@@ -1,3 +1,14 @@
+## Информация по последнему обновлению 1.0.2 ##
+1. Добавлены подключения обязательных модулей
+2. Cтрелки для сортировки блоков
+3. Поиск блоков в текущем шаблоне сайта
+4. Поддержка windows-1251
+5. Блок ссылка на пост инстраграме
+6. Блок ссылка на пост в твиттере
+7. Обновлена структура блока image (необходимо поправить скопированные шаблоны image, video)
+
+Все обновления: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates)
+
 ## Установка модуля ##
 
 Установите модуль "Редактор для контент-менеджеров" (sprint.editor) через маркетплейс
@@ -92,14 +103,3 @@
 внутри этих шаблонов. 
 
 Также будет поддерживаться следующая структура блоков: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure)
-
-## Информация по последнему обновлению 1.0.2 ##
-1. Добавлены подключения обязательных модулей
-2. Cтрелки для сортировки блоков
-3. Поиск блоков в текущем шаблоне сайта
-4. Поддержка windows-1251
-5. Блок ссылка на пост инстраграме
-6. Блок ссылка на пост в твиттере
-7. Обновлена структура блока image (необходимо поправить скопированные шаблоны image, video)
-
-Все обновления: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates)
