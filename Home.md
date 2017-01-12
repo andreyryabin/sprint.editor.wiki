@@ -60,6 +60,7 @@
 
 Вам конечно же не подойдут стандартные шаблоны блоков для отображения в публичке, 
 вот список путей в которых компонент будет искать ваши шаблоны блоков: 
+
 1. SITE_TEMPLATE_PATH/components/sprint.editor/blocks/{template_name}/{block_name}.php
 2. SITE_TEMPLATE_PATH/components/sprint.editor/blocks/.default/{block_name}.php
 3. local|bitrix/templates/.default/components/sprint.editor/blocks/{template_name}/{block_name}.php
