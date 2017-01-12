@@ -60,11 +60,12 @@
 
 Вам конечно же не подойдут стандартные шаблоны блоков для отображения в публичке, 
 вот список путей в которых компонент будет искать ваши шаблоны блоков: 
-
-1. local|bitrix/templates/.default/components/sprint.editor/blocks/{template_name}/{block_name}.php
-2. local|bitrix/templates/.default/components/sprint.editor/blocks/.default/{block_name}.php
-3. local|bitrix/components/sprint.editor/blocks/templates/{template_name}/{block_name}.php
-4. local|bitrix/components/sprint.editor/blocks/templates/.default/{block_name}.php
+1. SITE_TEMPLATE_PATH/components/sprint.editor/blocks/{template_name}/{block_name}.php
+2. SITE_TEMPLATE_PATH/components/sprint.editor/blocks/.default/{block_name}.php
+3. local|bitrix/templates/.default/components/sprint.editor/blocks/{template_name}/{block_name}.php
+4. local|bitrix/templates/.default/components/sprint.editor/blocks/.default/{block_name}.php
+5. local|bitrix/components/sprint.editor/blocks/templates/{template_name}/{block_name}.php
+6. local|bitrix/components/sprint.editor/blocks/templates/.default/{block_name}.php
 
 здесь {template_name} - это шаблон компонента, а {block_name} - название блока
 
@@ -73,7 +74,7 @@
 
 из bitrix/components/sprint.editor/blocks/templates/.default/
 
-в в bitrix/templates/шаблон_сайта/components/sprint.editor/blocks/.default/
+в в bitrix/templates/SITE_TEMPLATE_PATH/components/sprint.editor/blocks/.default/
 или в bitrix/templates/.default/components/sprint.editor/blocks/.default/
 чтоб не затерлись при обновлении
 
