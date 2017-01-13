@@ -19,55 +19,22 @@
 
 В настройках свойств инфоблоков и hightload-блоков появится новый тип свойства - "Редактор блоков"
 
-Создайте свойство с этим типом и переходите к редактированию элементов 
+Создайте свойство с этим типом, например EDITOR1 и переходите к редактированию элементов 
 
-## Подключение компонента в публичной части ##
-
-Способ 1 - вы знаете что у заданного элемента есть поле с редактором блоков и отображаете его
-
-```
-<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
-    'IBLOCK_ID' => 29,
-    'ELEMENT_ID' => 2994,
-    'PROPERTY_CODE' => 'EDITOR',
-),false,array(
-    'HIDE_ICONS' => 'Y'
-))?>
-```
-
-Способ 2 - вы знаете что у заданного элемента есть поле с редактором блоков, а может даже несколько и отображаете их
-
-```
-<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
-    'IBLOCK_ID' => 29,
-    'ELEMENT_ID' => 2994,
-),false,array(
-    'HIDE_ICONS' => 'Y'
-))?>
-```
-
-
-Способ 3 - вы самостоятельно получили содержимое поля редактора блоков и отображаете его
-```
-<?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
-    'JSON' => '[]',
-),false,array(
-    'HIDE_ICONS' => 'Y'
-))?>
-```
-
-## Подключение в шаблоне компонента bitrix:news.detail ##
+Подключите вывод блоков в публичной части
 
 ```
 <?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
     'IBLOCK_ID' => $arResult['IBLOCK_ID'],
     'ELEMENT_ID' => $arResult['ID'],
+    'PROPERTY_CODE' => 'EDITOR1',
 ),false,array(
     'HIDE_ICONS' => 'Y'
 ))?>
 
 ```
 
+Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 
 
 
