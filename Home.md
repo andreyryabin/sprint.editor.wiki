@@ -65,10 +65,9 @@
 желательно использовать префикс my_*
 
 ## Совместимость ##
-Совместимость от версии к версии будет сохраняться с шаблонами блоков и классами использующимися
-внутри этих шаблонов. 
+Совместимость от версии к версии будет сохраняться со структурой блоков, шаблонами блоков и классами использующимися внутри этих шаблонов. 
 
-Также будет поддерживаться следующая структура блоков: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure)
+Структура блоков: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure)
 
 ## Полезные ссылки ##
 
