@@ -22,7 +22,7 @@
 Создайте свойство с этим типом, например EDITOR1 и переходите к редактированию элементов 
 
 Подключите вывод блоков в публичной части 
-(пример для шаблона компонента bitrix:news.detail)
+(пример отображения в шаблоне компонента bitrix:news.detail)
 
 ```
 <?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
