@@ -76,6 +76,7 @@
 
 Также будет поддерживаться следующая структура блоков: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure)
 
+## Полезные ссылки ##
 
 Форма для вопросов и предложений 
 [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
