@@ -68,3 +68,6 @@
 
 Страничка модуля в маркетплейсе 
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+
+Скачать модуль (сюда будут выкладываться релизы)
+[https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
