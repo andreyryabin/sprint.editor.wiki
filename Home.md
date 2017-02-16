@@ -1,8 +1,3 @@
-## Последние обновления ##
-### 1.0.7 ###
-1. Добавлен блок "Видео Coub"
-2. Исправление ошибок для кодировки windows-1251 (автор Евгений Стещенко)
-
 Все обновления: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates)
 
 ## Установка модуля ##
