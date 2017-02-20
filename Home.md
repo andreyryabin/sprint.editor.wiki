@@ -1,4 +1,6 @@
-Все обновления: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Updates)
+## Что нового ##
+
+[http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
 ## Установка модуля ##
 
