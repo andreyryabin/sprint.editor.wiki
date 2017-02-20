@@ -33,3 +33,28 @@
     'HIDE_ICONS' => 'Y'
 ))?>
 ```
+
+
+
+### Пример подключения если редактор - пользовательсткое поле у категории в инфоблоке ###
+
+```
+#!php
+
+\CModule::IncludeModule('iblock');
+$aSection = \CIBlockSection::GetList(array(), array(
+    'IBLOCK_ID' => 5,
+    'ID' => 1
+), false, array(
+    'ID',
+    'IBLOCK_ID',
+    'UF_EDITOR1'
+))->Fetch();
+
+
+$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
+    'JSON' => $aSection['UF_EDITOR1'],
+),false,array(
+    'HIDE_ICONS' => 'Y'
+));
+```
