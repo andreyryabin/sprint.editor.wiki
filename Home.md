@@ -1,4 +1,4 @@
-## Что нового ##
+## Обновления ##
 
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
