@@ -1,6 +1,9 @@
 # Редактор для контент-менеджеров #
 
-Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
+* Форма для вопросов и предложений: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
+* Страничка модуля в маркетплейсе: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+* Скачать модуль (сюда будут выкладываться релизы) [https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
+* Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
 ## Установка модуля ##
 
@@ -55,17 +58,4 @@
 желательно использовать префикс my_*
 
 ## Совместимость ##
-Совместимость от версии к версии будет сохраняться со структурой блоков, шаблонами блоков и классами использующимися внутри этих шаблонов. 
-
-Структура блоков: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Structure)
-
-## Полезные ссылки ##
-
-Форма для вопросов и предложений 
-[https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
-
-Страничка модуля в маркетплейсе 
-[http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
-
-Скачать модуль (сюда будут выкладываться релизы)
-[https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
+Совместимость от версии к версии будет сохраняться со структурой блоков, шаблонами блоков и классами использующимися внутри этих шаблонов.
