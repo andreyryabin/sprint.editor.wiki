@@ -1,6 +1,6 @@
-## Обновления ##
+# Редактор для контент-менеджеров #
 
-[http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
+Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
 ## Установка модуля ##
 
