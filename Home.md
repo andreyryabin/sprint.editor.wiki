@@ -2,7 +2,7 @@
 
 * Форма для вопросов и предложений: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
 * Страничка модуля в маркетплейсе: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
-* Скачать модуль (сюда будут выкладываться релизы) [https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
+* Скачать модуль: [https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
 * Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
 ## Установка модуля ##
