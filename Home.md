@@ -4,6 +4,7 @@
 * Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 * Трекер задач: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
 * Скачать модуль: [https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
+* Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 
 ## Установка модуля ##
 
@@ -26,10 +27,6 @@
 ))?>
 
 ```
-
-Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
-
-
 
 ## Шаблоны для компонента ##
 
