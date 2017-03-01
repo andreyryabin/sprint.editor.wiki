@@ -6,6 +6,7 @@
 * Трекер задач: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
 * Скачать модуль: [https://yadi.sk/d/GN5OicOB3BHGad](https://yadi.sk/d/GN5OicOB3BHGad)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
+* Настройка списка блоков по умолчанию: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/iblock-default-editor-settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/iblock-default-editor-settings)
 
 ## Установка модуля ##
 
