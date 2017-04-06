@@ -1,4 +1,4 @@
-# Пример интеграции с Аспро-Оптимус #
+# Пример интеграции с Аспро:Оптимус #
 
 ## Устанавливаем редактор ##
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
