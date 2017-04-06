@@ -41,3 +41,60 @@
 
 
 ## Отображаем блоки редактора в публичной части ##
+
+Выводим редактор на страницу раздела 
+
+![Selection_023.png](https://bitbucket.org/repo/adr668/images/4122335579-Selection_023.png)
+
+
+файл /bitrix/templates/aspro_optimus/components/bitrix/catalog/main/section.php
+
+```
+#!php
+<div class="inner_wrapper">
+    <div class="group_description_block top">
+        <?$APPLICATION->IncludeComponent("sprint.editor:blocks", "aspro-catalog-section", array(
+            'IBLOCK_ID' => $arParams['IBLOCK_ID'],
+            'SECTION_ID' => $arSection['ID'],
+            'PROPERTY_CODE' => 'UF_EDITOR1',
+        ),false,array(
+            'HIDE_ICONS' => 'Y'
+        ))?>
+    </div>
+
+...
+
+</div>
+
+```
+
+
+
+Выводим редактор на страницу товара
+
+![Selection_024.png](https://bitbucket.org/repo/adr668/images/1609702726-Selection_024.png) 
+
+файл /bitrix/templates/aspro_optimus/components/bitrix/catalog.element/main/template.php
+
+
+```
+#!php
+<?if(strlen($arResult["DETAIL_TEXT"])):?>
+	<div class="detail_text"><?=$arResult["DETAIL_TEXT"]?></div>
+<?endif;?>
+
+<?$APPLICATION->IncludeComponent("sprint.editor:blocks", "aspro-catalog-element", array(
+    'IBLOCK_ID' => $arResult['IBLOCK_ID'],
+    'ELEMENT_ID' => $arResult['ID'],
+    'PROPERTY_CODE' => 'EDITOR1',
+),false,array(
+    'HIDE_ICONS' => 'Y'
+))?>
+
+```
+
+
+
+p.s.
+Важно понимать что эти шаблоны поставляются с решением аспро, они могут перезаписаться при обновлении, 
+одним из решений может быть их перенос в local/templates/aspro_optimus/.../
