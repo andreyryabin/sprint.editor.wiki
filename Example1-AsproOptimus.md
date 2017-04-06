@@ -18,7 +18,7 @@
 ![Selection_022.png](https://bitbucket.org/repo/adr668/images/87072857-Selection_022.png)
 
 
-## Добавляем редакто к разделам через пользовательское поле ##
+## Добавляем редактор к разделам через пользовательское поле ##
 Значение объект для пользовательского поля у раздела инфоблока с id=14 будет такое IBLOCK_14_SECTION
 
 ![Selection_012.png](https://bitbucket.org/repo/adr668/images/731568017-Selection_012.png)
