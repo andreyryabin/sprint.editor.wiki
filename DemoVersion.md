@@ -1,9 +1,13 @@
-# Демо версия редактора для контент-менеджеров #
-[http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+# Демо версия модуля Редактор для контент-менеджеров #
+* Платформа: 1С-Битрикс
+* Версия: 1.0.12
+* Блоки: Галерея, Заголовок, Текст, Картинка, Видео, Список
+* Полная версия: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+* Документация: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home)
 
 ## Всем привет! ##
 
-Думаю вы посмотрели видеоролик о работе редактора, почитали несколько [обзорных материалов](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home) и захотели потрогать его руками. 
+Думаю вы посмотрели видеоролик о работе редактора, почитали несколько обзорных материалов и захотели потрогать его руками. 
 
 Могу вам предложить установить редактор версии  1.0.12
 
@@ -13,11 +17,10 @@
 
 
 ## Ссылка на версию 1.0.12 ##
-* Архив - [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
-* Репозиторий - [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
+[https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
 
 
-## Инструкция по установке архива ##
+## Инструкция по установке ##
 * Заходим в админке в Контент - Структура сайта - Файлы и папки
 * Переходим в директорию /bitrix/modules/
 * Загружаем в нее архив с модулем
