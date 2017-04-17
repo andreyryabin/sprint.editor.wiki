@@ -17,6 +17,13 @@
 
 
 ## Инструкция по установке ##
+* Заходим в админке в Контент - Структура сайта - Файлы и папки
+* Перехеодим в директорию /bitrix/modules/
+* Загружаем в нее архив с модулем
+* Распаковываем (у вас появится директория /bitrix/modules/sprint.editor/)
+* Идем в Маркетплейс - Установленные решения, устанавливаем модуль
+
+
 ![Selection_029.png](https://bitbucket.org/repo/adr668/images/1270005155-Selection_029.png)
 
 ![Selection_030.png](https://bitbucket.org/repo/adr668/images/3478832990-Selection_030.png)
