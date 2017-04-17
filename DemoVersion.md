@@ -13,8 +13,8 @@
 
 
 ## Ссылка на версию 1.0.12 ##
-* Репозиторий - [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 * Архив - [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
+* Репозиторий - [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 
 
 ## Инструкция по установке архива ##
