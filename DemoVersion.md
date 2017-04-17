@@ -13,10 +13,11 @@
 
 
 ## Ссылка на версию 1.0.12 ##
-[https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
+Архив - [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
+Репозиторий - [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 
 
-## Инструкция по установке ##
+## Инструкция по установке архива ##
 * Заходим в админке в Контент - Структура сайта - Файлы и папки
 * Переходим в директорию /bitrix/modules/
 * Загружаем в нее архив с модулем
