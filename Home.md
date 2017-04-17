@@ -6,10 +6,10 @@
 * Все статьи по редактору: [https://dev.1c-bitrix.ru/search/?tags=sprint.editor](https://dev.1c-bitrix.ru/search/?tags=sprint.editor)
 * Трекер задач: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
 * Создать задачу: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
-* Демо версия: [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
 * Пример интеграции с Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
+* Демо версия: [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
 * Установка демо-версии: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion)
 
 ## Установка модуля ##
