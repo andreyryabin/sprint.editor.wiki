@@ -10,6 +10,7 @@
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
 * Пример интеграции с Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
+* Установка демо-версии (https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion)[https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion]
 
 ## Установка модуля ##
 
