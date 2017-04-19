@@ -14,9 +14,7 @@
 * Создать: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
 
 ## Демо версия ##
-
-* Скачать: [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
-* Установка демо-версии: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion)
+* Установка: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion)
 
 ## Установка модуля ##
 
