@@ -1,15 +1,21 @@
-# Редактор для контент-менеджеров (1С-Битрикс) #
-
-* Маркетплейс 1с-Битрикс: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
-* Обновления: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
+# Редактор для контент-менеджеров #
+* Платформа: 1С-Битрикс
+* Маркетплейс: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 * Документация: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home)
-* Все статьи по редактору: [https://dev.1c-bitrix.ru/search/?tags=sprint.editor](https://dev.1c-bitrix.ru/search/?tags=sprint.editor)
-* Трекер задач: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
-* Создать задачу: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
+
+## Материалы ##
+* Блог разработчика: [https://dev.1c-bitrix.ru/search/?tags=sprint.editor](https://dev.1c-bitrix.ru/search/?tags=sprint.editor)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
 * Пример интеграции с Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
-* Демо версия: [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
+
+## Задачи ##
+* Трекер: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
+* Создать: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
+
+## Демо версия ##
+
+* Скачать: [https://yadi.sk/d/2MGbUEhw3H4YTN](https://yadi.sk/d/2MGbUEhw3H4YTN)
 * Установка демо-версии: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/edit/DemoVersion)
 
 ## Установка модуля ##
