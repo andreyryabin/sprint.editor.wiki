@@ -4,7 +4,7 @@
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 
 ## Добавляем редактор к детальной странице товара ##
-![Selection_034.png](https://bitbucket.org/repo/adr668/images/702135996-Selection_034.png)
+![Selection_034.png](https://bitbucket.org/repo/adr668/images/2015363031-Selection_034.png)
 
 Теперь у вас должен появится редактор при редактировании товаров, если его не видно - настройте форму редактирования
 
