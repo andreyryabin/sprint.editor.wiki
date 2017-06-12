@@ -113,7 +113,7 @@
 Пример подключения редактора если он установлен в пользовательское поле категории инфоблока
 ```
 #!php
-
+<?
 \CModule::IncludeModule("iblock");
 $aSection = \CIBlockSection::GetList(Array(), Array(
     "IBLOCK_ID" => 5,
@@ -137,5 +137,5 @@ $APPLICATION->IncludeComponent(
         "HIDE_ICONS" => "Y"
     )
 );
-
+?>
 ```
