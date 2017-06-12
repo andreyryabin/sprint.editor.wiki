@@ -14,7 +14,7 @@
     Array(
         "ELEMENT_ID" => $arResult["ID"],
         "IBLOCK_ID" => $arResult["IBLOCK_ID"],
-        "PROPERTY_CODE" => "EDITOR",
+        "PROPERTY_CODE" => "EDITOR1",
         "USE_JQUERY" => "Y",
         "USE_FANCYBOX" => "Y",
     ),
