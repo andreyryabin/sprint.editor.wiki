@@ -29,7 +29,7 @@
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
-    array(
+    Array(
         "IBLOCK_ID" => 29,
         "ELEMENT_ID" => 2994,
         "PROPERTY_CODE" => "EDITOR1",
@@ -37,7 +37,7 @@
         "USE_FANCYBOX" => "Y",
     ),
     false,
-    array(
+    Array(
         "HIDE_ICONS" => "Y"
     )
 );?>
@@ -49,14 +49,14 @@
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
-    array(
+    Array(
         "IBLOCK_ID" => 29,
         "ELEMENT_ID" => 2994,
         "USE_JQUERY" => "Y",
         "USE_FANCYBOX" => "Y",
     ),
     false,
-    array(
+    Array(
         "HIDE_ICONS" => "Y"
     )
 );?>
@@ -69,7 +69,7 @@
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
-    array(
+    Array(
         "IBLOCK_ID" => 123,
         "SECTION_ID" => 111,
         "PROPERTY_CODE" => "UF_EDITOR1",
@@ -77,7 +77,7 @@
         "USE_FANCYBOX" => "Y",        
     ),
     false,
-    array(
+    Array(
         "HIDE_ICONS" => "Y"
     )
 );?>
@@ -90,13 +90,13 @@
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
-    array(
+    Array(
         "JSON" => "[]",
         "USE_JQUERY" => "Y",
         "USE_FANCYBOX" => "Y",        
     ),
     false,
-    array(
+    Array(
         "HIDE_ICONS" => "Y"
     )
 );?>
@@ -111,10 +111,10 @@
 #!php
 
 \CModule::IncludeModule("iblock");
-$aSection = \CIBlockSection::GetList(array(), array(
+$aSection = \CIBlockSection::GetList(Array(), Array(
     "IBLOCK_ID" => 5,
     "ID" => 1
-), false, array(
+), false, Array(
     "ID",
     "IBLOCK_ID",
     "UF_EDITOR1"
@@ -123,13 +123,13 @@ $aSection = \CIBlockSection::GetList(array(), array(
 $APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
-    array(
+    Array(
         "JSON" => $aSection["UF_EDITOR1"],
         "USE_JQUERY" => "Y",
         "USE_FANCYBOX" => "Y",
     ),
     false,
-    array(
+    Array(
         "HIDE_ICONS" => "Y"
     )
 );
