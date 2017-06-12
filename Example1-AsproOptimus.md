@@ -61,7 +61,7 @@
             'IBLOCK_ID' => $arParams['IBLOCK_ID'],
             'SECTION_ID' => $arSection['ID'],
             'PROPERTY_CODE' => 'UF_EDITOR1',
-        ),false,array(
+        ),$component,array(
             'HIDE_ICONS' => 'Y'
         ))?>
     </div>
@@ -91,7 +91,7 @@
     'IBLOCK_ID' => $arResult['IBLOCK_ID'],
     'ELEMENT_ID' => $arResult['ID'],
     'PROPERTY_CODE' => 'EDITOR1',
-),false,array(
+),$component,array(
     'HIDE_ICONS' => 'Y'
 ))?>
 
