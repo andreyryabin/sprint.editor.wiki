@@ -3,7 +3,7 @@
 * Маркетплейс: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 * Блог разработчика: [https://dev.1c-bitrix.ru/search/?tags=sprint.editor](https://dev.1c-bitrix.ru/search/?tags=sprint.editor)
 
-# Документация #
+## Документация ##
 
 * Модульные сетки: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
