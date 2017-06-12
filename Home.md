@@ -5,7 +5,6 @@
 
 # Документация #
 
-* Главная: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home)
 * Модульные сетки: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
