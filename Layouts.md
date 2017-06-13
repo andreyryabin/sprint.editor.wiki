@@ -1,5 +1,20 @@
 # Модульные сетки #
 
 
-Вводная про сетки
-[http://promo-creative.com/sistema-setok.html](http://promo-creative.com/sistema-setok.html)
+Система сеток Bootstrap имеет 12 колонок и являеться адаптивной, то есть колонки будут перестраиватся автоматически при изменении разрешения экрана.
+
+Классы сетки
+
+Система сеток Bootstrap имеет 4 класса:
+
+xs - мобильные телефоны (mobile)
+sm - планшеты (tablet)
+md - компьютеры (desktop)
+lg - компьютеры с большим монитором (large desktop)
+Указанные классы могут комбинироватся для создания более динамичных и гибких макетов.
+
+Обратите внимате на то что общая сумма колонок в ряду должна ровнятся 12.
+
+Подробнее
+* [http://promo-creative.com/sistema-setok.html](http://promo-creative.com/sistema-setok.html)
+* [http://getbootstrap.com/css/#grid](http://getbootstrap.com/css/#grid)
