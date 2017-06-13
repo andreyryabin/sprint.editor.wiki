@@ -15,6 +15,12 @@ lg - компьютеры с большим монитором (large desktop)
 
 Обратите внимате на то что общая сумма колонок в ряду должна ровнятся 12.
 
-Подробнее
-* [http://promo-creative.com/sistema-setok.html](http://promo-creative.com/sistema-setok.html)
-* [http://getbootstrap.com/css/#grid](http://getbootstrap.com/css/#grid)
+Подробнее:
+
+[http://promo-creative.com/sistema-setok.html](http://promo-creative.com/sistema-setok.html)
+
+[http://getbootstrap.com/css/#grid](http://getbootstrap.com/css/#grid)
+
+
+
+Реализация в модуле:
