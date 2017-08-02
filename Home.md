@@ -9,7 +9,7 @@
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
 * Пример интеграции с Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
-* Водяные знаки на фото в галереях и изображениях [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks)
+* Водяные знаки в галереях [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks)
 
 ## Задачи ##
 * Трекер: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
