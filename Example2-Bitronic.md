@@ -3,6 +3,9 @@
 Пример интеграции предоставил Павел Базилевский
 
 ## Устанавливаем модуль ##
+[http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+
+
 ![2017-08-08_19-21-49.png](https://bitbucket.org/repo/adr668/images/3464061602-2017-08-08_19-21-49.png)
 
 ## Добавляем редактор в категории товаров через пользовательское поле ##
