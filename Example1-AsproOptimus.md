@@ -1,7 +1,7 @@
 # Пример интеграции с Аспро:Оптимус #
 Пример интеграции предоставил Павел Никифоров
 
-## Устанавливаем редактор ##
+## Устанавливаем модуль ##
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 
 ## Добавляем редактор к детальной странице товара ##
