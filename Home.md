@@ -8,8 +8,12 @@
 * Модульные сетки: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts)
 * Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
-* Пример интеграции с Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
 * Водяные знаки в галереях [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks)
+
+## Примеры интеграции ##
+* Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
+* Битроник [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic)
+
 
 ## Задачи ##
 * Трекер: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
