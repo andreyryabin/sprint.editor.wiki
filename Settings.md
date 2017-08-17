@@ -21,7 +21,6 @@
 
 ```
 #!php
-
 <?php
 /*
  * этот файл перезаписывается при обновлениях
@@ -39,10 +38,10 @@ $settings = array(
     ),
 
     'layout_defaults' => array(
-        'layout1' => '',
-        'layout2' => 'md-6',
-        'layout3' => 'md-4',
-        'layout4' => 'md-3',
+        'type1' => '',
+        'type2' => 'md-6',
+        'type3' => 'md-4',
+        'type4' => 'md-3',
     ),
 
     'block_settings' => array(
