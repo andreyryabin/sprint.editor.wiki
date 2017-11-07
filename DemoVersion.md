@@ -1,34 +1,25 @@
 # Редактор для контент-менеджеров #
-## Демо версия ##
-
 * Платформа: 1С-Битрикс
 * Версия: 1.1.12
-* Полная версия: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
+* Последняя версия: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 * Документация: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home)
 
 ## Всем привет! ##
 
 Думаю вы посмотрели видеоролик о работе редактора, почитали несколько обзорных материалов и захотели установить его на своем проекте. 
 
-Могу вам предложить редактор версии  1.1.12
+Устанавливайте, он бесплатный :) а если не можете установить с маркета скачайте и установите отсюда
 
-Это полноценный рабочий модуль, только он не будет обновляться пока вы не купите лицензию.
-
-## Скачать демо версию ##
+## Скачать версию 1.1.12 ##
 [https://yadi.sk/d/FqCCCrqB3P9cTb](https://yadi.sk/d/FqCCCrqB3P9cTb)
 
 
-## Переход на платную версию даст вам ##
-
+## Установка через маркетплейс даст вам ##
 ### Новые блоки ###
-
 ### Обновления в течение года ###
+
 Список обновлений можно посмотреть на вкладке "Что нового"
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
-
-### Помощь в интеграции модуля ###
-
-## Давайте попробуем? ##
 
 ## Инструкция по установке ##
 * Скачиваем архив с демо-версией модуля
