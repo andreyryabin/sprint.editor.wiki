@@ -76,4 +76,4 @@ $block['settings']['myparam1']
 
 Отображение пользовательских настроек для текстовых блоков
 
-![Selection_028.png](https://bitbucket.org/repo/adr668/images/2888872716-Selection_028.png)
+![Selection_072.png](https://bitbucket.org/repo/adr668/images/2611863627-Selection_072.png)
