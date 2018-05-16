@@ -58,6 +58,7 @@ $settings = array(
 
 ```
 #!php
+<?php
 
 $settings = array(
     'title' => 'Пример настройки',
