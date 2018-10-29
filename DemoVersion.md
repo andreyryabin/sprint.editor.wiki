@@ -10,13 +10,8 @@
 
 Устанавливайте, он бесплатный :) а если не можете установить с маркета скачайте и установите отсюда
 
-## Скачать версию 1.1.12 ##
-[https://yadi.sk/d/FqCCCrqB3P9cTb](https://yadi.sk/d/FqCCCrqB3P9cTb)
+[https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 
-
-## Установка через маркетплейс даст вам ##
-### Новые блоки ###
-### Обновления в течение года ###
 
 Список обновлений можно посмотреть на вкладке "Что нового"
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
@@ -28,9 +23,3 @@
 * Загрузите в нее архив с модулем
 * Распакуйте архив, у вас появится директория /bitrix/modules/sprint.editor/
 * Перейдите в раздел Маркетплейс - Установленные решения и установите модуль
-
-![Selection_029.png](https://bitbucket.org/repo/adr668/images/1270005155-Selection_029.png)
-
-![Selection_030.png](https://bitbucket.org/repo/adr668/images/3478832990-Selection_030.png)
-
-![Selection_031.png](https://bitbucket.org/repo/adr668/images/812841297-Selection_031.png)
