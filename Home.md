@@ -10,6 +10,7 @@
 * Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
 * Водяные знаки в галереях [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks)
 * Структура содержимого редактора [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure)
+* Создание собственных блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks)
 
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
@@ -68,15 +69,6 @@
 
 Скопируйте шаблон в одну их этих директорий и редактируйте на свое усмотрение, скоированные шаблоны не затрутся при обновлении.
 
-
-## Создание новых блоков ##
-
-Пусть это будет пока секретом, но можете заглянуть в 
-/bitrix/admin/sprint.editor/blocks/
-
-сторонние блоки можно размещать в 
-/bitrix/admin/sprint.editor/my/
-желательно использовать префикс my_*
 
 ## Совместимость ##
 Совместимость от версии к версии будет сохраняться со структурой блоков, шаблонами блоков и классами использующимися внутри этих шаблонов.
