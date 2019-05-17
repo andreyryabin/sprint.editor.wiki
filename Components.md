@@ -15,8 +15,6 @@
         "ELEMENT_ID" => $arResult["ID"],
         "IBLOCK_ID" => $arResult["IBLOCK_ID"],
         "PROPERTY_CODE" => "EDITOR1",
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",
     ),
     $component,
     Array(
@@ -38,8 +36,6 @@
         "IBLOCK_ID" => 29,
         "ELEMENT_ID" => 2994,
         "PROPERTY_CODE" => "EDITOR1",
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",
     ),
     false,
     Array(
@@ -57,8 +53,6 @@
     Array(
         "IBLOCK_ID" => 29,
         "ELEMENT_ID" => 2994,
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",
     ),
     false,
     Array(
@@ -78,8 +72,6 @@
         "IBLOCK_ID" => 123,
         "SECTION_ID" => 111,
         "PROPERTY_CODE" => "UF_EDITOR1",
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",        
     ),
     false,
     Array(
@@ -97,8 +89,6 @@
     ".default", 
     Array(
         "JSON" => "[]",
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",        
     ),
     false,
     Array(
@@ -133,8 +123,6 @@ $APPLICATION->IncludeComponent(
     ".default", 
     Array(
         "JSON" => $aSection["UF_EDITOR1"],
-        "USE_JQUERY" => "Y",
-        "USE_FANCYBOX" => "Y",
     ),
     false,
     Array(
