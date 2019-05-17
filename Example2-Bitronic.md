@@ -74,8 +74,6 @@
 		    "ELEMENT_ID" => $arResult["ID"],
 		    "IBLOCK_ID" => $arResult["IBLOCK_ID"],
 		    "PROPERTY_CODE" => "EDITOR1",
-		    "USE_JQUERY" => "N",
-		    "USE_FANCYBOX" => "N",
 		),
 		$component,
 		Array(
