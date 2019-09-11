@@ -16,6 +16,7 @@
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
 * Битроник [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic)
+* Современный интернет-магазин [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop)
 
 
 ## Задачи ##
