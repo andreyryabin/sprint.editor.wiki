@@ -1,7 +1,7 @@
 # Редактор для контент-менеджеров #
 * Платформа: 1С-Битрикс
 * Маркетплейс: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
-* Блог разработчика: [https://dev.1c-bitrix.ru/search/?tags=sprint.editor](https://dev.1c-bitrix.ru/search/?tags=sprint.editor)
+* Блог разработчика: [https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/](https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/)
 * Группа в телеграм: [https://t-do.ru/sprint_editor](https://t-do.ru/sprint_editor)
 * Поддержать разработку [https://money.yandex.ru/to/410012104240288/500](https://money.yandex.ru/to/410012104240288/500)
 ## Документация ##
