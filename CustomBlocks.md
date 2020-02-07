@@ -5,7 +5,11 @@
 
 блок также должен называться с префика my_* , например my_text
 
-также в script.js внутри блока надо укзать его имя в методе регистрации блока sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
+также в script.js внутри блока надо укзать его имя в методе регистрации блока 
+
+```
+sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
+```
 
 **Входящие параметры метода:**
 
