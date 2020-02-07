@@ -85,6 +85,8 @@ var html = sprint_editor.renderTemplate('BLOCK_NAME-TEMPLATE_NAME', data)
 
 ## Составные блоки ##
 
+Позволяет отобразить одни блоки внутри других
+
 script.js
 
 ```
