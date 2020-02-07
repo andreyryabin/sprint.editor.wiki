@@ -73,10 +73,10 @@ $el.on('click', '.sp-btn-add', function(){//...});
 **Метод renderTemplate**
 
 ```
-var html = sprint_editor.renderTemplate('BLOCK_NAME-TEMPLATE_NAME', result)
+var html = sprint_editor.renderTemplate('BLOCK_NAME-TEMPLATE_NAME', data)
 ```
 
-Возвращает html шаблона данными, название шаблона должно состоять из 
+Возвращает html-отображение шаблона с данными, название шаблона должно состоять из 
 названия блока и названия шаблона внутри блока (задается в config.json секция templates)
 
 
