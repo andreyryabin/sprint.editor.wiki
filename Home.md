@@ -13,6 +13,8 @@
 * Структура содержимого редактора [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure)
 * Создание собственных блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks)
 * Индексация блоков (событие OnGetSearchIndex) [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex)
+* Автоматическое добавление блоков через обработчик OnBeforeShowComponentBlocks
+[https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks)
 
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
