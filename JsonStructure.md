@@ -116,6 +116,7 @@ layout": "0,0" - первая сетка, первая колонка
     ],
     "layouts": [
         {
+            "settings":[],
             "columns": [
                 {
                     "css": "col-md-6"
@@ -126,6 +127,7 @@ layout": "0,0" - первая сетка, первая колонка
             ]
         },
         {
+            "settings":[],
             "columns": [
                 {
                     "css": "col-md-12"
