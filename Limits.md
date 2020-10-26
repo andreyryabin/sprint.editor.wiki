@@ -18,6 +18,8 @@
 Покажутся свойства в которых можно безопасно увеличить размер колонки, если они есть - жмите "выполнить".
 
 
+## 1 этап - конвертируем свойства в настройках инфоблока ##
+
 ![Выделение_008.png](https://bitbucket.org/repo/adr668/images/2841226563-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_008.png)
 
 ![Выделение_009.png](https://bitbucket.org/repo/adr668/images/2608308026-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_009.png)
@@ -26,8 +28,13 @@
 
 ![Выделение_014.png](https://bitbucket.org/repo/adr668/images/324790821-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_014.png)
 
+
+## 2 этап - конвертируем свойства редактора в настройках модуля ## 
+
 ![Выделение_011.png](https://bitbucket.org/repo/adr668/images/2457951192-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_011.png)
 
 ![Выделение_012.png](https://bitbucket.org/repo/adr668/images/71054126-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_012.png)
 
 ![Выделение_013.png](https://bitbucket.org/repo/adr668/images/2043446027-%D0%92%D1%8B%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_013.png)
+
+После этого в редактор можно разместить материал размером до 4GB.
