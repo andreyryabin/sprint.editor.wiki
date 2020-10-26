@@ -15,6 +15,7 @@
 * Индексация блоков (событие OnGetSearchIndex) [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex)
 * Автоматическое добавление блоков через обработчик OnBeforeShowComponentBlocks
 [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks)
+* Ограничения на число блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits)
 
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
