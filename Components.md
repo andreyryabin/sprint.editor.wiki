@@ -88,7 +88,7 @@
     "sprint.editor:blocks", 
     ".default", 
     Array(
-        "JSON" => "[]",
+        "JSON" => "json-строка с контентом редактора",
     ),
     false,
     Array(
