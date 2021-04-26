@@ -96,3 +96,40 @@ $block['settings']['myparam1']
 Отображение пользовательских настроек для текстовых блоков
 
 ![Selection_072.png](https://bitbucket.org/repo/adr668/images/2611863627-Selection_072.png)
+
+
+## Пример для разграничения к настройками в зависимости от роли и группы пользователей ##
+
+файл с настройками local/admin/sprint.editor/settings/myexample.php 
+
+
+```
+#!php
+<?php
+global $USER;
+
+$userGroups = $USER->GetUserGroupArray();
+
+$moderatorGroup1 = 5;
+$moderatorGroup2 = 6;
+
+if (in_array(5, $USER->GetUserGroupArray())) {
+    $settings = [
+        'block_enabled' => [
+            'htag',
+            'text',
+            'gallery',
+        ],
+    ];
+} elseif (in_array($moderatorGroup2, $USER->GetUserGroupArray())) {
+    $settings = [
+        'block_enabled' => [
+            'htag',
+            'text',
+            'gallery',
+            'image',
+            'twitter'
+        ],
+    ];
+}
+```
