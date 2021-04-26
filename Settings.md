@@ -113,7 +113,7 @@ $userGroups = $USER->GetUserGroupArray();
 $moderatorGroup1 = 5;
 $moderatorGroup2 = 6;
 
-if (in_array(5, $USER->GetUserGroupArray())) {
+if (in_array($moderatorGroup1, $userGroups)) {
     $settings = [
         'block_enabled' => [
             'htag',
@@ -121,7 +121,7 @@ if (in_array(5, $USER->GetUserGroupArray())) {
             'gallery',
         ],
     ];
-} elseif (in_array($moderatorGroup2, $USER->GetUserGroupArray())) {
+} elseif (in_array($moderatorGroup2, $userGroups)) {
     $settings = [
         'block_enabled' => [
             'htag',
