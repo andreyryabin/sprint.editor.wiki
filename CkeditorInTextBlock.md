@@ -1,0 +1,45 @@
+Заменяем визуальный редактор trumbowyg на ckeditor в текстовом блоке, пример кастомизации стандартного блока без изменения структуры материала.
+
+1) Копируем папку bitrix/admin/sprint.editor/blocks/text
+
+в local/admin/sprint.editor/blocks/text
+
+2) Подключаем через конфиг блока внешние скрипты ckeditor через cdn или из локальной директории 
+
+
+```json
+{
+  "title": "Текст",
+  "sort": "20",
+  "js": [
+    "https://cdn.ckeditor.com/ckeditor5/29.1.0/classic/ckeditor.js"
+  ]
+}
+
+```
+
+3) Инициализируем ckeditor в скрипте текстового блока 
+
+```javascript
+
+sprint_editor.registerBlock('text', function ($, $el, data, settings) {
+
+        data = $.extend({
+            value: ''
+        }, data);
+
+        this.getData = function () {
+            return data;
+        };
+
+        this.collectData = function () {
+            data.value = $el.find('.sp-text').val();
+            return data;
+        };
+
+        this.afterRender = function () {
+            ClassicEditor.create($el.find('.sp-text').get(0));
+        };
+    }
+);
+```
