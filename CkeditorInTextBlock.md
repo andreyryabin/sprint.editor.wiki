@@ -48,3 +48,8 @@ sprint_editor.registerBlock('text', function ($, $el, data, settings) {
     }
 );
 ```
+
+
+Результат
+
+![Selection_012.png](https://bitbucket.org/repo/adr668/images/1851370598-Selection_012.png)
