@@ -6,7 +6,7 @@
 
 в local/admin/sprint.editor/blocks/text
 
-2) Подключаем через конфиг блока внешние скрипты ckeditor через cdn или из локальной директории 
+2) Подключаем в конфиге блока внешние скрипты ckeditor через cdn или из локальной директории 
 
 Правим local/admin/sprint.editor/blocks/text/config.json
 
