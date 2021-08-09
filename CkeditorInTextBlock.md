@@ -8,6 +8,7 @@
 
 2) Подключаем через конфиг блока внешние скрипты ckeditor через cdn или из локальной директории 
 
+Правим local/admin/sprint.editor/blocks/text/config.json
 
 ```json
 {
@@ -21,6 +22,8 @@
 ```
 
 3) Инициализируем ckeditor в скрипте текстового блока 
+
+Правим local/admin/sprint.editor/blocks/text/script.js
 
 ```javascript
 
