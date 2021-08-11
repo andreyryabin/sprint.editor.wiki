@@ -21,29 +21,34 @@
 
 ```
 
-3) Инициализируем ckeditor в скрипте текстового блока 
+3) Инициализируем ckeditor5 в скрипте текстового блока 
 
 Правим local/admin/sprint.editor/blocks/text/script.js
 
 ```javascript
-
 sprint_editor.registerBlock('text', function ($, $el, data, settings) {
-
         data = $.extend({
             value: ''
         }, data);
+
+        let editor;
 
         this.getData = function () {
             return data;
         };
 
         this.collectData = function () {
-            data.value = $el.find('.sp-text').val();
+            data.value = editor.getData();
             return data;
         };
 
         this.afterRender = function () {
-            ClassicEditor.create($el.find('.sp-text').get(0));
+            ClassicEditor
+                .create(
+                    $el.find('.sp-text').get(0)
+                ).then(newEditor => {
+                editor = newEditor;
+            });
         };
     }
 );
