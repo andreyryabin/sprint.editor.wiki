@@ -3,7 +3,7 @@
 * Маркетплейс: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
 * Блог разработчика: [https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/](https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/)
 * Группа в телеграм: [https://t-do.ru/sprint_editor](https://t-do.ru/sprint_editor)
-* Поддержать разработку [https://money.yandex.ru/to/410012104240288/500](https://money.yandex.ru/to/410012104240288/500)
+* Поддержать разработку [https://yoomoney.ru/to/410012104240288](https://yoomoney.ru/to/410012104240288)
 ## Документация ##
 
 * Модульные сетки: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Layouts)
