@@ -1,6 +1,6 @@
 # Подключаем список стилей в текстовом блоке с редактором trumbowyg. #
 
-В станадратном текстовом блоке подключен визуальный редактор [trumbowyg](https://alex-d.github.io/Trumbowyg/) 
+В стандартном текстовом блоке подключен визуальный редактор [trumbowyg](https://alex-d.github.io/Trumbowyg/) 
 
 ![Selection_021.png](https://bitbucket.org/repo/adr668/images/2635005625-Selection_021.png)
 
