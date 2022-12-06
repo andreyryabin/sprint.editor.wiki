@@ -1,1 +1,84 @@
 # Подключаем список стилей в текстовом блоке с редактором trumbowyg. #
+
+В станадратном текстовом блоке подключен визуальный редактор [trumbowyg](https://alex-d.github.io/Trumbowyg/) 
+
+![Selection_021.png](https://bitbucket.org/repo/adr668/images/2635005625-Selection_021.png)
+
+Можно сделать для него выпадающий список стилей, чтобы получить любое оформление текста, например такое
+
+![Selection_022.png](https://bitbucket.org/repo/adr668/images/1751585415-Selection_022.png)
+
+
+1) Сделайте файл с пользовательскими настройками, например 
+local/admin/sprint.editor/settings/text-styles.php
+
+с содержимым 
+
+```php
+<?php
+
+$settings = [
+    'title' => 'local/text-styles.php',
+    'block_settings' => [
+        'text' => [
+            'csslist' => [
+                'type'  => 'hidden',
+                'value' => [
+                    'sp-text-1' => 'Стиль 1',
+                    'sp-text-2' => 'Стиль 2',
+                    'sp-text-3' => 'Стиль 3',
+                ],
+            ],
+        ],
+    ],
+];
+
+
+```
+
+2) Положите рядом css-файл в котором задано нужно оформление для css-классов
+local/admin/sprint.editor/settings/text-styles.css
+
+
+```css
+.sp-text-1 {
+    background: #a55;
+    color: #fff;
+
+}
+
+.sp-text-2 {
+    background: #5a5;
+    color: #fff;
+}
+
+.sp-text-3 {
+    background: #55a;
+    color: #fff;
+}
+
+
+```
+
+3) Подключите файл настроек к свойству с редактором
+
+![Selection_023.png](https://bitbucket.org/repo/adr668/images/2010658832-Selection_023.png)
+
+![Selection_024.png](https://bitbucket.org/repo/adr668/images/672205273-Selection_024.png)
+
+4) Сохраните свойство редактора и обновите страницу на которой редактировали элемент
+
+в админке у текстового блока появится выпадающий список стилей, которым можно украсить ваш текст
+
+
+5) файл со стилями local/admin/sprint.editor/settings/text-styles.css автоматически подключается только в админке редактора, в публичной части подключите его в ручную, например в шаблоне сайта
+
+```php
+так
+\Bitrix\Main\Page\Asset::getInstance()->addCss('/local/admin/sprint.editor/settings/text-styles.css');
+или так
+$APPLICATION->SetAdditionalCSS('/local/admin/sprint.editor/settings/text-styles.css');
+или так 
+<link href="/local/admin/sprint.editor/settings/text-styles.css" rel="stylesheet" />
+
+```
