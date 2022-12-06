@@ -82,3 +82,15 @@ $APPLICATION->SetAdditionalCSS('/local/admin/sprint.editor/settings/text-styles.
 <link href="/local/admin/sprint.editor/settings/text-styles.css" rel="stylesheet" />
 
 ```
+
+
+Это базовый способ добавить оформление станадартному текстовому блоку и если его недостаточно 
+можно:
+
+1) сделать копию текстового блока, положив его в папку /local/admin/sprint.editor/blocks/text/
+и править его на усвое усмотрение
+
+2) Заменить его на любой другой визуальный редактор, например ckeditor
+https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock
+
+3) Сделать свой блок https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks
