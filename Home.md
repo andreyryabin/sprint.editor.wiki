@@ -17,6 +17,7 @@
 [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks)
 * Ограничения на число блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits)
 * Подключаем ckeditor в текстовом блоке [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock)
+* Подключаем список стилей в текстовом блоке с редактором trumbowyg [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomStylesInTextBlock](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomStylesInTextBlock)
 
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
