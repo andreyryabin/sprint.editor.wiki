@@ -25,7 +25,10 @@ sp-x-btn-БЛОК
     width: 100px;
 }
 ```
+
+
 **Результат**
+
 ![Selection_046.png](https://bitbucket.org/repo/adr668/images/368733226-Selection_046.png)
 
 ## Пример: меняем содержимое кнопки
@@ -47,7 +50,10 @@ $settings = array(
     ],
 );
 ```
+
+
 **Результат**
+
 ![Selection_048.png](https://bitbucket.org/repo/adr668/images/562854438-Selection_048.png)
 
 
@@ -83,5 +89,8 @@ $settings = array(
     ],
 );
 ```
+
+
 **Результат**
+
 ![Selection_049.png](https://bitbucket.org/repo/adr668/images/2116288310-Selection_049.png)
