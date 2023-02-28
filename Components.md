@@ -7,7 +7,8 @@
 ## Примеры ##
 
 Вы подключили редактор в шаблоне компонента bitrix:news.detail
-```
+```php
+
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks",
     ".default",
@@ -28,7 +29,7 @@
 
 Вы подключили редактор к элементам инфоблока 
 
-```
+```php
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
@@ -46,7 +47,7 @@
 
 Вы подключили редактор к элементам инфоблока и не указали код свойства редактора - тогда компонент сам найдет все редакторы у этого элемента и отобразит
 
-```
+```php
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
@@ -63,8 +64,8 @@
 
 
 Вы подключили редактор к разделам инфоблока с помощью пользовательского поля
-```
-#!php
+```php
+
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
@@ -83,7 +84,8 @@
 
 
 вы самостоятельно получили содержимое поля редактора блоков (например у пользовательского поля) и отображаете его
-```
+```php
+
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks", 
     ".default", 
@@ -105,8 +107,7 @@
 
 используете метод Fetch() вместо GetNext() чтобы избежать двойного декодирования строки json в html-сущности
 
-```
-#!php
+```php
 <?
 \CModule::IncludeModule("iblock");
 $aSection = \CIBlockSection::GetList(Array(), Array(
@@ -140,8 +141,7 @@ $APPLICATION->IncludeComponent(
 
 параметр SHOW_AREAS - позволит отобразить битриксовую панельку с возможностью редактирования этой области
 
-```
-#!php
+```php
 
 <? $APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", [
     'IBLOCK_TYPE' => 'content',

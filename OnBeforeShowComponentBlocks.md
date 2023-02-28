@@ -14,10 +14,7 @@
 
 **Пример добавления блока my_advert после любого третьего блока**
 
-```
-#!php
-
-<?php
+```php
 
 AddEventHandler(
     'sprint.editor',
@@ -45,10 +42,7 @@ AddEventHandler(
 **Пример добавления блока my_advert после каждого третьего блока**
 
 
-```
-#!php
-
-<?php
+```php
 
 AddEventHandler(
     'sprint.editor',

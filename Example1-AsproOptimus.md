@@ -54,8 +54,7 @@
 
 файл /bitrix/templates/aspro_optimus/components/bitrix/catalog/main/section.php
 
-```
-#!php
+```php
 <div class="inner_wrapper">
     <div class="group_description_block top">
         <?$APPLICATION->IncludeComponent("sprint.editor:blocks", "aspro-catalog-section", array(
@@ -82,8 +81,7 @@
 файл /bitrix/templates/aspro_optimus/components/bitrix/catalog.element/main/template.php
 
 
-```
-#!php
+```php
 <?if(strlen($arResult["DETAIL_TEXT"])):?>
 	<div class="detail_text"><?=$arResult["DETAIL_TEXT"]?></div>
 <?endif;?>

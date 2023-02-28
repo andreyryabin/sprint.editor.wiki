@@ -46,8 +46,7 @@
 
 Вставляем нужный нам код:
 
-```
-#!php
+```php
 <div class="inner_wrapper">
     <div class="group_description_block top">
         <?$APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", array(
@@ -80,8 +79,7 @@
 ![2017-10-27_16-29-02.png](https://bitbucket.org/repo/adr668/images/256992363-2017-10-27_16-29-02.png)
 
 Вставляем следующий код:
-```
-#!php
+```php
 
 <?$APPLICATION->IncludeComponent(
     "sprint.editor:blocks",

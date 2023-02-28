@@ -15,7 +15,6 @@ local/admin/sprint.editor/settings/text-styles.php
 с содержимым 
 
 ```php
-<?php
 
 $settings = [
     'title' => 'local/text-styles.php',
@@ -72,15 +71,17 @@ local/admin/sprint.editor/settings/text-styles.css
 
 
 5) файл со стилями local/admin/sprint.editor/settings/text-styles.css автоматически подключается только в админке редактора, в публичной части подключите его в ручную, например в шаблоне сайта
-
+   так
 ```php
-так
 \Bitrix\Main\Page\Asset::getInstance()->addCss('/local/admin/sprint.editor/settings/text-styles.css');
+```
 или так
+```php
 $APPLICATION->SetAdditionalCSS('/local/admin/sprint.editor/settings/text-styles.css');
-или так 
+```
+или так
+```php
 <link href="/local/admin/sprint.editor/settings/text-styles.css" rel="stylesheet" />
-
 ```
 
 

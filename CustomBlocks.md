@@ -7,7 +7,7 @@
 
 также в script.js внутри блока надо укзать его имя в методе регистрации блока 
 
-```
+```javascript
 sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
 ```
 
@@ -34,9 +34,7 @@ sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
 
 **Пример конфига блока**
 
-```
-#!json
-
+```json
 {
   "title": "Картинка с текстом",
   "sort": "920"
@@ -44,8 +42,7 @@ sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
 ```
 
 пример конфига с подключением дополнительных скриптов, стилей, шаблонов
-```
-#!json
+```json
 {
   "title": "Компонент",
   "sort": "120",
@@ -66,13 +63,13 @@ sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
 
 или обрабатываем клик по кнопке внутри блока 
 
-```
+```javascript
 $el.on('click', '.sp-btn-add', function(){//...});
 ```
 
 **Метод renderTemplate**
 
-```
+```javascript
 var html = sprint_editor.renderTemplate('BLOCK_NAME-TEMPLATE_NAME', data)
 ```
 
@@ -89,8 +86,7 @@ var html = sprint_editor.renderTemplate('BLOCK_NAME-TEMPLATE_NAME', data)
 
 script.js
 
-```
-#!javascript
+```javascript
 
 sprint_editor.registerBlock('my_image_text', function ($, $el, data) {
     var areas = [
@@ -122,8 +118,7 @@ sprint_editor.registerBlock('my_image_text', function ($, $el, data) {
 
 template.html
 
-```
-#!html
+```html
 Картинка 
 <div class="sp-area1"></div>
 

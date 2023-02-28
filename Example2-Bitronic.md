@@ -34,8 +34,7 @@
 
 Вставляем код
 
-```
-#!php
+```php
 
 <div class="inner_wrapper">
     <div class="group_description_block top">
@@ -63,8 +62,7 @@
 
 ## Отображаем редактор в карточке товара ##
 		
-```
-#!php
+```php
 <div class="desc" itemprop="description">
 	<?= $arResult['DETAIL_TEXT'] ?>
 	<?$APPLICATION->IncludeComponent(
