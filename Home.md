@@ -26,10 +26,6 @@
 * Современный интернет-магазин [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop)
 
 
-## Задачи ##
-* Трекер: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open](https://bitbucket.org/andrey_ryabin/sprint.editor/issues?status=new&status=open)
-* Создать: [https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new](https://bitbucket.org/andrey_ryabin/sprint.editor/issues/new)
-
 ## Демо версия ##
 * Установка: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/DemoVersion)
 
