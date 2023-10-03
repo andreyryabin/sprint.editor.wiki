@@ -6,28 +6,28 @@
 * Поддержать разработку [https://yoomoney.ru/to/410012104240288](https://yoomoney.ru/to/410012104240288)
 ## Документация ##
 
-* Модульные сетки: [/Layouts](/Layouts)
-* Варианты подключения компонента: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Components)
-* Настройки редактора: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Settings)
-* Водяные знаки в галереях [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Watermarks)
-* Структура содержимого редактора [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/JsonStructure)
-* Создание собственных блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks)
-* Индексация блоков (событие OnGetSearchIndex) [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/SearchIndex)
+* Модульные сетки: [https://github.com/andreyryabin/sprint.editor/wiki/Layouts](https://github.com/andreyryabin/sprint.editor/wiki/Layouts)
+* Варианты подключения компонента: [https://github.com/andreyryabin/sprint.editor/wiki/Components](https://github.com/andreyryabin/sprint.editor/wiki/Components)
+* Настройки редактора: [https://github.com/andreyryabin/sprint.editor/wiki/Settings](https://github.com/andreyryabin/sprint.editor/wiki/Settings)
+* Водяные знаки в галереях [https://github.com/andreyryabin/sprint.editor/wiki/Watermarks](https://github.com/andreyryabin/sprint.editor/wiki/Watermarks)
+* Структура содержимого редактора [https://github.com/andreyryabin/sprint.editor/wiki/JsonStructure](https://github.com/andreyryabin/sprint.editor/wiki/JsonStructure)
+* Создание собственных блоков [https://github.com/andreyryabin/sprint.editor/wiki/CustomBlocks](https://github.com/andreyryabin/sprint.editor/wiki/CustomBlocks)
+* Индексация блоков (событие OnGetSearchIndex) [https://github.com/andreyryabin/sprint.editor/wiki/SearchIndex](https://github.com/andreyryabin/sprint.editor/wiki/SearchIndex)
 * Автоматическое добавление блоков через обработчик OnBeforeShowComponentBlocks
-[https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks)
-* Ограничения на число блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Limits)
-* Подключаем ckeditor в текстовом блоке [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock)
-* Подключаем список стилей в текстовом блоке с редактором trumbowyg [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomStylesInTextBlock](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomStylesInTextBlock)
-* Кастомизация панели со списком блоков [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomToolbar](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomToolbar)
+[https://github.com/andreyryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks](https://github.com/andreyryabin/sprint.editor/wiki/OnBeforeShowComponentBlocks)
+* Ограничения на число блоков [https://github.com/andreyryabin/sprint.editor/wiki/Limits](https://github.com/andreyryabin/sprint.editor/wiki/Limits)
+* Подключаем ckeditor в текстовом блоке [https://github.com/andreyryabin/sprint.editor/wiki/CkeditorInTextBlock](https://github.com/andreyryabin/sprint.editor/wiki/CkeditorInTextBlock)
+* Подключаем список стилей в текстовом блоке с редактором trumbowyg [https://github.com/andreyryabin/sprint.editor/wiki/CustomStylesInTextBlock](https://github.com/andreyryabin/sprint.editor/wiki/CustomStylesInTextBlock)
+* Кастомизация панели со списком блоков [https://github.com/andreyryabin/sprint.editor/wiki/CustomToolbar](https://github.com/andreyryabin/sprint.editor/wiki/CustomToolbar)
 
 ## Примеры интеграции ##
-* Аспро:Оптимус [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example1-AsproOptimus)
-* Битроник [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example2-Bitronic)
-* Современный интернет-магазин [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Example3-BitrixShop)
+* Аспро:Оптимус [https://github.com/andreyryabin/sprint.editor/wiki/Example1-AsproOptimus](https://github.com/andreyryabin/sprint.editor/wiki/Example1-AsproOptimus)
+* Битроник [https://github.com/andreyryabin/sprint.editor/wiki/Example2-Bitronic](https://github.com/andreyryabin/sprint.editor/wiki/Example2-Bitronic)
+* Современный интернет-магазин [https://github.com/andreyryabin/sprint.editor/wiki/Example3-BitrixShop](https://github.com/andreyryabin/sprint.editor/wiki/Example3-BitrixShop)
 
 
 ## Демо версия ##
-* Установка: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/DemoVersion](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/DemoVersion)
+* Установка: [https://github.com/andreyryabin/sprint.editor/wiki/DemoVersion](https://github.com/andreyryabin/sprint.editor/wiki/DemoVersion)
 
 ## Установка модуля ##
 

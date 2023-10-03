@@ -1,7 +1,7 @@
 # Редактор для контент-менеджеров #
 * Платформа: 1С-Битрикс
 * Последняя версия: [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/)
-* Документация: [https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home](https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/Home)
+* Документация: [https://github.com/andreyryabin/sprint.editor/wiki/Home](https://github.com/andreyryabin/sprint.editor/wiki/Home)
 
 ## Всем привет! ##
 
@@ -9,7 +9,7 @@
 
 Устанавливайте, он бесплатный :) а если не можете установить с маркета, скачайте и установите отсюда
 
-[https://bitbucket.org/andrey_ryabin/sprint.editor/src](https://bitbucket.org/andrey_ryabin/sprint.editor/src)
+[https://github.com/andreyryabin/sprint.editor/src](https://github.com/andreyryabin/sprint.editor/src)
 или
 [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 

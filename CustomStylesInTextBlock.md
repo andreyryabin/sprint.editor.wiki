@@ -92,6 +92,6 @@ $APPLICATION->SetAdditionalCSS('/local/admin/sprint.editor/settings/text-styles.
 и править его на усвое усмотрение
 
 2) Заменить его на любой другой визуальный редактор, например ckeditor
-https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CkeditorInTextBlock
+https://github.com/andreyryabin/sprint.editor/wiki/CkeditorInTextBlock
 
-3) Сделать свой блок https://bitbucket.org/andrey_ryabin/sprint.editor/wiki/CustomBlocks
+3) Сделать свой блок https://github.com/andreyryabin/sprint.editor/wiki/CustomBlocks
