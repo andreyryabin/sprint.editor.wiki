@@ -8,7 +8,7 @@
 также в script.js внутри блока надо укзать его имя в методе регистрации блока 
 
 ```javascript
-sprint_editor.registerBlock('text', function ($, $el, data, settings)  { //... }
+sprint_editor.registerBlock('my_text', function ($, $el, data, settings)  { //... }
 ```
 
 **Входящие параметры метода:**
