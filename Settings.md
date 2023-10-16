@@ -17,7 +17,7 @@
 Позволяют добавлять дополнительные параметры к блокам, для создания таких настроек надо создать файл с настройками в директории /bitrix/admin/sprint.editor/settings/ или /local/admin/sprint.editor/settings/ 
 за основу можно взять файл example.php
 
-### Пример настройки, добавляем текстовым блокам дополнительное оформление ###
+### Пример настройки, добавляем текстовому блоку дополнительное оформление ###
 
 ```php
 
@@ -41,17 +41,6 @@ $settings = array(
             ),
         ),
 
-        'image' => array(
-            'myparam1' => array(
-                'type' => 'select',
-                'value' => array(
-                    'style1' => 'Стиль 1',
-                    'style2' => 'Стиль 2',
-                    'style3' => 'Стиль 3',
-                )
-            ),
-        ),
-
     ),
 
 );
@@ -71,7 +60,7 @@ $settings = array(
 Правим шаблон блока к которому добавили параметров
 bitrix/templates/.default/components/sprint.editor/blocks/.default/text.php
 
-```
+```php
 <?php /** @var $block array */
 
 $settings = !empty($block['settings']) ? $block['settings'] : [];
