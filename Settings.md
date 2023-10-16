@@ -29,9 +29,14 @@ $settings = array(
             'myparam1' => array(
                 'type' => 'select',
                 'value' => array(
-                    'style1' => 'Стиль 1',
-                    'style2' => 'Стиль 2',
-                    'style3' => 'Стиль 3',
+                    'style1' => 'Цитата',
+                    'style2' => 'Сноска',
+                )
+            ),
+            'myparam2' => array(
+                'type' => 'select',
+                'value' => array(
+                    'style4' => 'Яркий фон',
                 )
             ),
         ),
@@ -51,6 +56,44 @@ $settings = array(
 
 );
 ```
+
+Эти настройки теперь отображаются в админке у заданных блоков, их можно включать-выключать и они сохраняются при сохранении материала, в объекте settings.
+Пример:
+
+```
+"name": "text"
+"value":"Тексn блока"
+"settings": {"myparam1": "style1"},
+```
+
+Однако на сайте эти настройки никак не проявляют себя, шаблон блока никак не использует эту информацию, ведь это ваша произвольная настройка, научим его:
+
+Правим шаблон блока к которому добавили параметров
+bitrix/templates/.default/components/sprint.editor/blocks/.default/text.php
+
+```
+<?php /** @var $block array */
+
+$settings = !empty($block['settings']) ? $block['settings'] : [];
+
+$myparam1 = !empty($settings['myparam1']) ? $settings['myparam1'] : '';
+$myparam2 = !empty($settings['myparam2']) ? $settings['myparam2'] : '';
+?>
+
+<?php if ($myparam1 == 'style1') { //выводим текст блока  в каком-либо оформлении ?>
+    <div class="text-block-style1">
+        <?= $block['value'] ?>
+    </div>
+<?php } else { //выводим текст блока без какого-либо оформления?>
+    <?= $block['value'] ?>
+<?php } ?>
+```
+
+
+Теперь блоки с настройкой myparam1 = style1 будут обёрнуты в div с классом text-block-style1
+
+
+
 
 ### Пример настройки, оставляем только определенный набор блоков и 2 сетки ###
 
