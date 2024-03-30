@@ -19,6 +19,8 @@
 * Подключаем ckeditor в текстовом блоке [https://github.com/andreyryabin/sprint.editor/wiki/CkeditorInTextBlock](https://github.com/andreyryabin/sprint.editor/wiki/CkeditorInTextBlock)
 * Подключаем список стилей в текстовом блоке с редактором trumbowyg [https://github.com/andreyryabin/sprint.editor/wiki/CustomStylesInTextBlock](https://github.com/andreyryabin/sprint.editor/wiki/CustomStylesInTextBlock)
 * Кастомизация панели со списком блоков [https://github.com/andreyryabin/sprint.editor/wiki/CustomToolbar](https://github.com/andreyryabin/sprint.editor/wiki/CustomToolbar)
+* Конструктор составных блоков [https://github.com/andreyryabin/sprint.editor/wiki/ComplexBuilder](https://github.com/andreyryabin/sprint.editor/wiki/ComplexBuilder)
+
 
 ## Примеры интеграции ##
 * Аспро:Оптимус [https://github.com/andreyryabin/sprint.editor/wiki/Example1-AsproOptimus](https://github.com/andreyryabin/sprint.editor/wiki/Example1-AsproOptimus)
