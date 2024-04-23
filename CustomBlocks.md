@@ -15,7 +15,7 @@ sprint_editor.registerBlock('my_text', function ($, $el, data, settings, current
 
 * $ - jquery
 * $el - jquery объект блока
-* data - данные для блока, то содержимое что хранится в структуре как раз
+* data - данные для блока, то содержимое что сохранится в базе данных
 * settings - пользовательские настройки блока
 * currentEditorParams - все пользовательские настройки редактора
 
