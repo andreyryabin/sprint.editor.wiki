@@ -158,9 +158,8 @@ $APPLICATION->IncludeComponent(
 
 ### Используем конструктор макетов как место хранения контента редактора
 
-данный способ не требует базы данных, так как макеты хранятся в json-файлах в директории 
-bitrix/admin/sprint.editor/packs
-или local/admin/sprint.editor/packs
+данный способ не требует базы данных, так как макеты хранятся в json-файлах
+ в директории bitrix/admin/sprint.editor/packs или local/admin/sprint.editor/packs
 
 ```php
 
