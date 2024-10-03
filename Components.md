@@ -135,6 +135,9 @@ $APPLICATION->IncludeComponent(
 
 ### Пример подключения редактора как включаемой области в произвольном месте сайта.
 
+
+### Используем инфоблоки как место хранения контента редактора
+
 Создадим инфоблок с включаемыми областями, например
 с кодом include_areas и типом content, создадим в инфоблоке свойство с редактором с EDITOR1, 
 создадим элемент с кодом common_information_1, заполним и выведем его в произвольном месте сайта
@@ -149,5 +152,19 @@ $APPLICATION->IncludeComponent(
     'ELEMENT_CODE' => 'common_information_1',
     'PROPERTY_CODE' => 'EDITOR1',
     'SHOW_AREAS' => 'Y',
+]); ?>
+```
+
+
+### Используем конструктор макетов как место хранения контента редактора
+
+данный способ не требует базы данных, так как макеты хранятся в json-файлах в директории 
+bitrix/admin/sprint.editor/packs
+или local/admin/sprint.editor/packs
+
+```php
+
+<? $APPLICATION->IncludeComponent("sprint.editor:blocks", ".default", [
+ 'PACK_ID' => 'hello1',
 ]); ?>
 ```
