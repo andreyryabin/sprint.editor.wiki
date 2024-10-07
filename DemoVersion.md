@@ -11,6 +11,9 @@
 
 [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 
+![Selection_090](https://github.com/user-attachments/assets/e3840ea2-1b0b-437a-9ba3-092dc58e3bd8)
+
+
 
 Список обновлений можно посмотреть на вкладке "Что нового"
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
