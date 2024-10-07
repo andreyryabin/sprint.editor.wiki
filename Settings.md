@@ -47,7 +47,7 @@ $settings = array(
 ```
 Разные виды настроек
 
-```
+```php
 $settings = [
     'title' => 'Пример настройки 2',
     'block_settings' => [
