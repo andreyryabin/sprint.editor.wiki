@@ -9,8 +9,6 @@
 
 Устанавливайте, он бесплатный :) а если не можете установить с маркета, скачайте и установите отсюда
 
-[https://github.com/andreyryabin/sprint.editor/src](https://github.com/andreyryabin/sprint.editor/src)
-или
 [https://github.com/andreyryabin/sprint.editor](https://github.com/andreyryabin/sprint.editor)
 
 
