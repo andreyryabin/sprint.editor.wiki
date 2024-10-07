@@ -16,6 +16,7 @@
 
 
 Список обновлений можно посмотреть на вкладке "Что нового"
+
 [http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link](http://marketplace.1c-bitrix.ru/solutions/sprint.editor/#tab-log-link)
 
 ## Инструкция по установке ##
