@@ -45,7 +45,7 @@ $settings = array(
 
 );
 ```
-Разные виды настроек
+Разные виды настроек, порддерживается text, dropdown, select
 
 ```php
 $settings = [
