@@ -7,4 +7,102 @@
 [Принцип работы составных блоков](https://github.com/andreyryabin/sprint.editor/wiki/ComplexBlocks)
 
 
+## Пример 1
 
+Создаём составной блок "Заголовок + текст"
+
+![Selection_001](https://github.com/user-attachments/assets/29f3ef67-115d-4113-89b6-ea3f4cd568cc)
+
+Конструктор сгенерирует блок для админки с включаемыми областями
+
+/bitrix/admin/sprint.editor/complex/complex_htext_item/ (или в папке /local/admin/ если она есть)
+
+Содержимое script.js
+
+```js
+sprint_editor.registerBlock('complex_htext_item', function ($, $el, data) {
+    var areas = [
+    {
+        "blockName": "htag",
+        "dataKey": "htag",
+        "container": ".sp-area-1"
+    },
+    {
+        "blockName": "text",
+        "dataKey": "text",
+        "container": ".sp-area-2"
+    }
+];
+});
+```
+
+И php-шаблон блока для редактирования в публичной части, который можно скопировать себе в bitrix/templates/.default/components/sprint.editor/blocks/.default и править на своё усмотрение
+
+Файл /bitrix/components/sprint.editor/blocks/templates/.default/complex_htext_item.php
+
+```php
+<?php 
+/**
+ * @var $block array
+ * @var $this SprintEditorBlocksComponent
+ */
+?><div class="sp-complex sp-complex_htext_item">
+<?php $this->includeBlock($block['htag']);?>
+<?php $this->includeBlock($block['text']);?>
+</div>
+```
+
+
+## Пример 2
+
+Создаём составной блок с динамической частью
+
+Допустим нам нужен блок в котором есть множественный "Заголовок + текст"
+
+```text
+Заголовок
+
+Заголовок 1
+Текст 1
+...
+Заголовок N
+Текст N
+```
+
+Динамическую часть с множественным добавлением может предоставить нам блок контейнер (container)
+
+Сделаем составной блок из заголовка и контейнера
+
+![Selection_002](https://github.com/user-attachments/assets/58d6079e-6dd8-4e0e-9870-41f23f8b4861)
+
+
+И укажем что контейнер может добавлять только наш блок "Заголовок + текст"
+
+/bitrix/admin/sprint.editor/complex/complex_htexts/config.json
+
+```json
+{
+    "title": "Тексты",
+    "sort": 500,
+    "complex_settings": {
+        "container": {
+            "blocks": {
+                "type": "hidden",
+                "value": {
+                    "complex_htext_item": "Новая запись"
+                }
+            }
+        }
+    }
+}
+```
+
+complex_settings - секция описывающая настройки вложенных блоков в составной
+container - это ключ с названием блока "контейнер"
+blocks - это стандартная настройка блока "контейнер", которая определяет список блоков которые можно в него добавлять
+
+
+
+## Архив с примерами 1 и 2
+
+[complex_htexts.zip](https://github.com/user-attachments/files/17368025/complex_htexts.zip)
