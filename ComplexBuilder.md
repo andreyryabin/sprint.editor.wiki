@@ -36,7 +36,7 @@ sprint_editor.registerBlock('complex_htext_item', function ($, $el, data) {
 });
 ```
 
-И php-шаблон блока для редактирования в публичной части, который можно скопировать себе в bitrix/templates/.default/components/sprint.editor/blocks/.default и править на своё усмотрение
+Конструктор сгенерирует и php-шаблон блока для редактирования в публичной части, который можно скопировать себе в bitrix/templates/.default/components/sprint.editor/blocks/.default и править на своё усмотрение
 
 Файл /bitrix/components/sprint.editor/blocks/templates/.default/complex_htext_item.php
 
