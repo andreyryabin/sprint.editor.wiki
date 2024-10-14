@@ -120,4 +120,4 @@ html-содержимое шаблона вставится в объект $el
     };
 ```
 
-(Составные блоки)[https://github.com/andreyryabin/sprint.editor/wiki/ComplexBlocks]
+[Составные блоки](https://github.com/andreyryabin/sprint.editor/wiki/ComplexBlocks)
