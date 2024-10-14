@@ -4,6 +4,8 @@
 
 Конструктор создает составные блоки без написания програмного кода
 
+[Принцип создания блоков](https://github.com/andreyryabin/sprint.editor/wiki/CustomBlocks)
+
 [Принцип работы составных блоков](https://github.com/andreyryabin/sprint.editor/wiki/ComplexBlocks)
 
 
