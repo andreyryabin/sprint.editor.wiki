@@ -79,6 +79,38 @@ sprint_editor.registerBlock('complex_2_container', function ($, $el, data) {
 
 Тогда их настройки можно описать так
 
+**В файле config.json составного блока**
+
+
+```
+{
+    "title": "Два контейнера",
+    "sort": 500,
+    "complex_settings": {
+        "container_abc": {
+            "blocks": {
+                "type": "hidden",
+                "value": {
+                    "video": "Видео",
+                    "image": "Картинка",
+                }
+            }
+        },
+        "container_xyz": {
+            "blocks": {
+                "type": "hidden",
+                "value": {
+                    "htag": "Заголовок",
+                    "text": "Текст",
+                }
+            }
+        }
+    }
+}
+```
+
+**В глобальном файле пользовательских настроек**
+
 ```php
 $settings = [
     'complex_settings' => [
@@ -92,8 +124,8 @@ $settings = [
                 'blocks' => [
                     'type'  => 'hidden',
                     'value' => [
-                        'htag' => 'htag',
-                        'text' => 'text',
+                        'video' => 'Видео',
+                        'image' => 'Картинка',
                     ],
                 ],
             ],
@@ -102,8 +134,8 @@ $settings = [
                 'blocks' => [
                     'type'  => 'hidden',
                     'value' => [
-                        'htag' => 'image',
-                        'text' => 'video',
+                        'htag' => 'Заголовок',
+                        'text' => 'Текст',
                     ],
                 ],
             ],
