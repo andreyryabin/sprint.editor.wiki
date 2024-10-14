@@ -76,7 +76,9 @@ sprint_editor.registerBlock('complex_htext_item', function ($, $el, data) {
 ![Selection_002](https://github.com/user-attachments/assets/58d6079e-6dd8-4e0e-9870-41f23f8b4861)
 
 
-И укажем что контейнер может добавлять только наш блок "Заголовок + текст"
+И укажем что контейнер может добавлять только наш блок "Заголовок + текст" 
+
+Эту настройку в конфиге придётся задать вручную
 
 /bitrix/admin/sprint.editor/complex/complex_htexts/config.json
 
