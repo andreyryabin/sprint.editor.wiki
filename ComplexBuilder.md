@@ -107,6 +107,10 @@ sprint_editor.registerBlock('complex_htext_item', function ($, $el, data) {
 * container - это ключ с названием блока "контейнер"
 * blocks - это стандартная настройка блока "контейнер", которая определяет список блоков которые можно в него добавлять
 
+Результат
+
+![Selection_106](https://github.com/user-attachments/assets/c159c943-add5-4b72-9ab3-083587a0c0bb)
+
 
 
 ## Архив с примерами 1 и 2
