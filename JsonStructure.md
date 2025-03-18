@@ -137,3 +137,48 @@ layout": "0,0" - первая сетка, первая колонка
     ]
 }
 ```
+
+## Примеры работы со структурой через апи модуля ##
+
+[https://github.com/andreyryabin/sprint.editor/blob/master/examples/Example1.php](https://github.com/andreyryabin/sprint.editor/blob/master/examples/Example1.php)
+
+
+### Пример 1
+
+Собираем все заголовки в одну строку
+
+```php
+CModule::IncludeModule('sprint.editor');
+
+use Sprint\Editor\Structure\Structure;
+
+
+$structure = (new Structure())->fromJson('{...}');
+
+$content = '';
+foreach ($structure->getBlocks() as $block) {
+    if ($block->getName() == 'htag') {
+        $content .= $block->getDataByKey('value') . ' ';
+    }
+}
+return $content;
+
+```
+
+
+### Пример 2
+Меняем данные первого текстового блока в первой колонке
+
+```php
+CModule::IncludeModule('sprint.editor');
+
+use Sprint\Editor\Structure\Structure;
+
+$structure = (new Structure())->fromJson('{...}');
+
+$structure->getLayoutByIndex(0)
+    ->getColumnByIndex(0)
+    ->getBlockByIndex(0)
+    ->setData(['value' => 'Другой текст']);
+
+```
