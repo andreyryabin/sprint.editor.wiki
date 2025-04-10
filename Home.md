@@ -4,6 +4,12 @@
 * Блог разработчика: [https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/](https://dev.1c-bitrix.ru/community/webdev/user/39653/blog/)
 * Группа в телеграм: [https://t.me/sprint_editor](https://t.me/sprint_editor)
 * Поддержать разработку [https://yoomoney.ru/to/410012104240288](https://yoomoney.ru/to/410012104240288)
+
+## Платная поддержка ##
+
+[https://github.com/andreyryabin/sprint.editor/wiki/PremiumSupport](https://github.com/andreyryabin/sprint.editor/wiki/PremiumSupport)
+
+
 ## Документация ##
 
 * Модульные сетки: [https://github.com/andreyryabin/sprint.editor/wiki/Layouts](https://github.com/andreyryabin/sprint.editor/wiki/Layouts)
